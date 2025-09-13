@@ -1,0 +1,124 @@
+*{
+    font-family:"Calibri";
+    box-sizing:border-box;
+}
+
+body{
+    background: linear-gradient(90deg, #ba5a0c, #940707 );
+
+}
+
+.main{
+    background-color: white;
+    width:500px;
+    margin: 100px auto 0px;
+    padding-left:30px;
+    padding-bottom:35px;
+    border-radius:20px;
+
+}
+
+.main h2{
+    font-weight:bolder;
+    padding-top:20px;
+    padding-left:10px;
+    
+}
+
+.main img{
+    width:25px;
+    height:25px;
+    margin-left:10px;
+    
+}
+
+.search{
+    background-color:rgb(227, 227, 227);
+    display:flex;
+    justify-content:space-between;
+    padding-left:20px;
+    border-radius:60px;
+    margin-right:28px;
+    
+}
+
+
+.search input{
+    font-size:25px;
+    background-color: transparent;
+    border-radius:60px;
+    border:0;
+    color:black;
+    padding:10px;
+    outline:0;
+}
+
+.search button{
+    font-size:25px;
+    border-radius:60px;
+    background-color:#e4751a;
+    border:0;
+    color:white;
+    cursor:pointer;
+    padding:10px 50px;
+    
+}
+
+ul{
+    margin-top:10px;
+}
+
+ul li{
+    list-style:none;
+    padding:10px 18px;
+    font-size:22px;
+    cursor:pointer; 
+    position:Relative;   
+}
+
+ul li::before{
+    content:'';
+    position:absolute;
+    height:30px;
+    width:30px;
+    background-image: url('circle.png');
+    background-size: cover;
+    background-position:center;
+    border-radius:50%; /* resmin arka planı siyahtı ve kareydi bunu yoketmek için böyle yaptım */
+    left:-20px; 
+    /* margin-left, padding-left yazmıyoruz çünkü position:Relative verdiğimiz
+    yere göre, o yerin left'ine göre ayarlıyor */
+}
+
+.checked{
+    color:#555;
+    text-decoration:line-through;
+
+}
+
+.checked::before{
+    background-image: url('tik.jpg')
+}
+
+ul li span{
+    position: absolute;
+    right:35px;
+    top:5px;
+    font-size: 30px;
+    color:gray;
+    width:35px;
+    height:35px;
+    /* font-size ile boyutunu ayarlamışken neden width verdik?
+    Çünkü aşağıdaki kodda background'a renk verilir ve o background'un boyutunu ayarlamak
+    için span'e hem width verildi hem de çarpıyı ortalamak için display flex kullanıldı*/
+    display:flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+ul li span:hover{
+    background:rgb(227, 227, 227);
+    border-radius:50%;
+    
+}
